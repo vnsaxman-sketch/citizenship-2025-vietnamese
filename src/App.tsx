@@ -9,12 +9,12 @@ function App() {
     <div className="app-shell">
       <header className="site-header">
         <NavLink to="/" className="brand">
-          Citizenship 2026
+          Citizenship 2026-2027
           <span>English + Vietnamese</span>
+	  <span> Developed by: Long Nguyen </span>
         </NavLink>
 
 	<NavLink to="/english-skills">English Skills</NavLink>
-
         <nav>
           <NavLink to="/practice">Practice</NavLink>
           <NavLink to="/mock-test">Mock Test</NavLink>

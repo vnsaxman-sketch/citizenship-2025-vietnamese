@@ -58,7 +58,7 @@ main {
   display: block;
   margin-top: 3px;
   color: #55708f;
-  font-size: 0.75rem;
+  font-size: 1.00rem;
   font-weight: 600;
 }
 
@@ -84,7 +84,7 @@ main {
 }
 
 .hero {
-  padding: 64px;
+  padding: 44px;
   border-radius: 28px;
   color: #fff;
   background: linear-gradient(135deg, #123a63, #176b50);

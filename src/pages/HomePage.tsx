@@ -6,9 +6,10 @@ export default function HomePage() {
       <p className="eyebrow">Independent bilingual study aid</p>
 
       <h1>
-        U.S. Citizenship 2026 Practice
+        U.S. Citizenship 2026-2027 Practice
         <span>Luyện Thi Quốc Tịch Hoa Kỳ 2026</span>
       </h1>
+      <p> Developed by: Long Nguyen </p>
 
       <p className="hero-text">
         Practice citizenship civics, English speaking, reading, and writing
